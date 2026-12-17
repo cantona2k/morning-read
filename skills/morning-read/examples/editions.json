@@ -1,0 +1,77 @@
+[
+  {
+    "date": "2026-12-17",
+    "notice": "Four dispatches from space",
+    "rows": [
+      {
+        "title": "The last view from Terra",
+        "text": "After nearly 27 years watching Earth, NASA’s Terra satellite captured one last image of the Mississippi River Delta.",
+        "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+        "author": "NASA Earth Observatory",
+        "tag": "Earth",
+        "source": "Web",
+        "angle": "A single frame shows the shape of the delta. A record this long shows how the river moved."
+      },
+      {
+        "title": "A blind test for a mission to Mercury",
+        "text": "German researchers sent laboratories a mystery dust called Mercury Y. The challenge was to identify its ingredients without knowing the recipe.",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+        "author": "ESA",
+        "tag": "Research",
+        "source": "Web"
+      },
+      {
+        "title": "Earth from 2,100 miles up",
+        "text": "OSIRIS-APEX took this photograph as it passed Earth in September 2025.",
+        "url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+        "author": "NASA",
+        "tag": "Field notes",
+        "source": "Web"
+      },
+      {
+        "title": "Geminids between the walnut trees",
+        "text": "A meteor shower, framed by winter branches, is NASA’s Astronomy Picture of the Day.",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+        "author": "NASA",
+        "tag": "Field notes",
+        "source": "Web"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "notice": "From the field",
+    "rows": [
+      {
+        "title": "A great egret at Kennedy",
+        "text": "A great egret takes off in the wetlands beside Kennedy Space Center.",
+        "url": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
+        "author": "NASA",
+        "tag": "Earth",
+        "source": "Web"
+      },
+      {
+        "title": "Two orbiters at Mercury",
+        "text": "After eight years of travel, the European and Japanese spacecraft are now in separate orbits around Mercury.",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+        "author": "ESA",
+        "tag": "Space",
+        "source": "Web"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "notice": "Research notes",
+    "rows": [
+      {
+        "title": "Two cyclones, opposite directions",
+        "text": "Twin storms swirled on opposite sides of the equator over the Indian Ocean.",
+        "url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+        "author": "NASA",
+        "tag": "Earth",
+        "source": "Web"
+      }
+    ]
+  }
+]

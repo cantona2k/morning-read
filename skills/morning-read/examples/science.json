@@ -1,0 +1,42 @@
+{
+  "title": "Morning Read",
+  "timezone": "Europe/Berlin",
+  "time": "06:30",
+  "topics": [
+    "spacecraft",
+    "Earth",
+    "climate",
+    "astronomy"
+  ],
+  "companies": [
+    "NASA",
+    "ESA"
+  ],
+  "voices": [],
+  "avoid": [],
+  "sections": [
+    "Space",
+    "Earth",
+    "Field notes"
+  ],
+  "max_stories": 12,
+  "lookback_days": 3,
+  "feeds": [
+    {
+      "name": "NASA",
+      "url": "https://www.nasa.gov/feed/",
+      "section": "Space"
+    },
+    {
+      "name": "ESA",
+      "url": "https://www.esa.int/rss/science.rss",
+      "section": "Space"
+    },
+    {
+      "name": "NASA Earth",
+      "url": "https://www.nasa.gov/feeds/iotd-feed/",
+      "section": "Earth"
+    }
+  ],
+  "social": []
+}
