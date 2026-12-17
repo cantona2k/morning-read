@@ -757,7 +757,9 @@ def main():
                 print(
                     home / "index.html",
                     len(data[0]["rows"]),
-                    "stories · review ID",
+                    "story · review ID"
+                    if len(data[0]["rows"]) == 1
+                    else "stories · review ID",
                     digest(home)[:16],
                 )
             return
