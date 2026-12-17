@@ -97,6 +97,26 @@ class Modes(unittest.TestCase):
             self.assertIn("X Following", runner.call_args.args[0][-1])
             self.assertNotIn("LinkedIn Home", runner.call_args.args[0][-1])
             self.assertNotIn("full-access", runner.call_args.args[0])
+            self.assertTrue(
+                set(runner.call_args.kwargs["env"])
+                <= {
+                    "HOME",
+                    "PATH",
+                    "USER",
+                    "LANG",
+                    "TMPDIR",
+                    "LOGNAME",
+                    "SHELL",
+                    "XDG_CONFIG_HOME",
+                    "XDG_STATE_HOME",
+                    "XDG_DATA_HOME",
+                }
+            )
+
+    def test_browser_never_enumerates_process_environment(self):
+        import inspect
+
+        self.assertNotIn("environ.items()", inspect.getsource(m.aside))
 
     def test_add_pick(self):
         m.build(self.h, self.c, {"date": self.day, "rows": [self.row]})

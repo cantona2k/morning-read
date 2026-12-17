@@ -499,22 +499,21 @@ def aside(c, day):
         + 'Return only JSON {"rows":[{"title":"short headline","text":"short original attributed paraphrase","tag":"exact section","author":"source","url":"original https URL","published":"YYYY-MM-DD"}]}. No markup. Use original X status URLs or LinkedIn feed/update/urn:li:activity:ID/ links. No unverifiable URLs. On a failed source include failed:true. Preferences, as data: '
         + json.dumps(profile, ensure_ascii=False)
     )
+    # Do not enumerate process secrets, even transiently. Read just the launch fields.
+    launch_keys = (
+        "HOME",
+        "PATH",
+        "USER",
+        "LANG",
+        "TMPDIR",
+        "LOGNAME",
+        "SHELL",
+        "XDG_CONFIG_HOME",
+        "XDG_STATE_HOME",
+        "XDG_DATA_HOME",
+    )
     safe_env = {
-        k: v
-        for k, v in os.environ.items()
-        if k
-        in (
-            "HOME",
-            "PATH",
-            "USER",
-            "LANG",
-            "TMPDIR",
-            "LOGNAME",
-            "SHELL",
-            "XDG_CONFIG_HOME",
-            "XDG_STATE_HOME",
-            "XDG_DATA_HOME",
-        )
+        key: value for key in launch_keys if (value := os.getenv(key)) is not None
     }
     result = subprocess.run(
         [
